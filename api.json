@@ -507,7 +507,7 @@
             "key": "美帕影视",
             "name": "美帕｜APP",
             "type": 3,
-            "api": "./py/美帕影视.py",
+            "api": "https://git.acwing.com/bh666/bhmb/-/raw/main/py/%E7%BE%8E%E5%B8%95%E5%BD%B1%E8%A7%86.py",
             "searchable": 1,
             "changeable": 1,
             "quickSearch": 1,
