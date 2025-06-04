@@ -506,7 +506,7 @@
      {
       "key": "奇优🏮秒播",
       "name": "奇优|播",
-     "jar": "./lib/XBPQ.jar",
+     "jar": "https://gitee.com/lwlxh/tvhome/raw/master/o.jar",
       "type": 3,
       "api": "csp_XBPQ",
       "searchable": 1,
