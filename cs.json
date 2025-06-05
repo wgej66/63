@@ -348,17 +348,6 @@
         "version": ""
       }
     },
-	{
-      "key": "QD4K",
-      "name": "🔥QD影视｜1080P",
-      "type": 3,
-      "api": "csp_AppYsV2",
-	  "jar": "https://gitee.com/baohe2025/bh/raw/master/spider.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "http://172.83.156.150:1010/api.php/app/"
-    },
     {
 		"key": "push_agent",
 		"name": "🛴推送┃播放",
