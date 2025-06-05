@@ -272,7 +272,7 @@
 	},
 	{
       "key": "橘子",
-      "name": "橘子｜APP",
+      "name": "🐓橘子｜1080P",
       "type": 3,
       "quickSearch": 1,
       "api": "csp_AppGet",
@@ -287,7 +287,7 @@
     },
 	{
       "key": "米兔",
-      "name": "米兔｜APP",
+      "name": "🐂米兔｜1080P",
       "type": 3,
       "quickSearch": 1,
       "api": "csp_AppGet",
@@ -302,7 +302,7 @@
     },
 	{
       "key": "在看",
-      "name": "在看｜APP",
+      "name": "👟在看｜1080P",
       "type": 3,
       "quickSearch": 1,
       "api": "csp_AppGet",
@@ -317,7 +317,7 @@
     },
 	 {
       "key": "星河",
-      "name": "星河｜APP",
+      "name": "🐀星河｜1080P",
       "type": 3,
       "quickSearch": 1,
       "api": "csp_AppGet",
@@ -332,7 +332,7 @@
     },
     {
       "key": "若惜",
-      "name": "若惜｜APP",
+      "name": "🏖若惜｜1080P",
       "type": 3,
       "quickSearch": 1,
       "api": "csp_AppGet",
@@ -347,7 +347,7 @@
     },
 	{
       "key": "QD4K",
-      "name": "QD影视｜影视",
+      "name": "🔥QD影视｜1080P",
       "type": 3,
       "api": "csp_AppYsV2",
 	  "jar": "https://gitee.com/baohe2025/bh/raw/master/spider.jar",
