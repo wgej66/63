@@ -49,7 +49,7 @@
     },
 	{
       "key": "二三",
-      "name": "木偶┃1080P",
+      "name": "🧸木偶┃1080P",
       "type": 3,
       "api": "csp_Muou",
 	  "jar": "./spider.jar",
@@ -58,7 +58,7 @@
     },
 	{
       "key": "浪酷弹幕",
-      "name": "浪酷┃1080P",
+      "name": "✈️浪酷┃1080P",
       "type": 3,
       "api": "csp_TianTian",
 	  "jar": "./spider.jar",
@@ -72,7 +72,7 @@
     },
 	{
       "key": "蝴蝶",
-      "name": "蝴蝶┃1080P",
+      "name": "💯蝴蝶┃1080P",
       "type": 3,
       "api": "csp_Hudie",
 	  "jar": "./spider.jar",
@@ -81,14 +81,14 @@
     },
 	{
       "key": "追剧弹幕",
-      "name": "追剧｜1080P",
+      "name": "👨追剧｜1080P",
       "type": 3,
       "api": "./JS/drpy2.min.js",
       "ext": "./JS/追剧弹幕.js"
     },
 	 {
       "key": "hipy_js_TVB云播",
-      "name": "TVB┃1080P",
+      "name": "🚗TVB┃1080P",
       "type": 3,
       "api": "./lib/drpy2.min.js",
       "searchable": 1,
@@ -99,7 +99,7 @@
     },
 	{
       "key": "永乐影视",
-      "name": "永乐┃1080P",
+      "name": "🛹永乐┃1080P",
       "type": 3,
       "api": "csp_XBPQ",
 	  "jar": "./spider.jar",
@@ -107,7 +107,7 @@
     },
 	{
       "key": "云播💋蓝光",
-      "name": "云播┃1080P",
+      "name": "☁️云播┃1080P",
       "type": 3,
       "api": "csp_XBPQ",
       "jar": "./spider.jar",
@@ -138,7 +138,7 @@
     },
 	{
       "key": "奇优🏮秒播",
-      "name": "奇优|1080P",
+      "name": "🎬奇优|1080P",
      "jar": "https://gitee.com/lwlxh/tvhome/raw/master/o.jar",
       "type": 3,
       "api": "csp_XBPQ",
