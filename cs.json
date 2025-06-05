@@ -71,6 +71,14 @@
       }
     },
 	{
+      "key": "荐片",
+      "name": "荐片｜1080P",
+      "api": "csp_Jianpian",
+      "type": 3,
+      "playerType": 1,
+      "ext": "http://api2.rinhome.com"
+    },
+	{
       "key": "蝴蝶",
       "name": "💯蝴蝶┃1080P",
       "type": 3,
