@@ -1,5 +1,5 @@
  {
-  "spider": "",
+  "spider": "https://cnb.cool/zhyadc/YsBox/-/git/raw/main/jar/custom_spider.jar",
   "sites": [
     {
       "key": "drpy_js_豆瓣",
