@@ -34,6 +34,18 @@
 		"playerType": 2,
 		"ext": "http://172.83.156.150:1010/api.php/app/"
 	},
+	{
+      "key": "厂长弹幕",
+      "name": "🐸厂长┃1080P",
+      "type": 3,
+      "api": "csp_Czzy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "danmu": true
+      }
+    },
     {
 		"key": "悠悠",
 		"name": "🏆悠悠┃1080P",
