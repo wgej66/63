@@ -1,5 +1,5 @@
  {
-  "spider": "https://cnb.cool/zhyadc/YsBox/-/git/raw/main/jar/custom_spider.jar",
+  "spider": "https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1749036552788/labixiaoxin.jpg",
   "sites": [
     {
       "key": "drpy_js_豆瓣",
