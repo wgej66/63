@@ -1,7 +1,7 @@
  {
   "spider": "https://gitee.com/lwlxh/tvhome/raw/master/cs.jpg",
   "sites": [
-    {
+     {
       "key": "drpy_js_豆瓣",
       "name": "豆瓣",
       "type": 3,
