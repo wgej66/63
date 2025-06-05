@@ -1,4 +1,5 @@
-
+ {
+  "spider": "./spider.jar",
   "sites": [
     {
       "key": "drpy_js_豆瓣",
