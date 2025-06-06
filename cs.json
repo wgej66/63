@@ -22,13 +22,18 @@
             "ext": "http://cms.lygdyy.cn/api.php/app/"
     },
 	{
-		"key": "天天",
-		"name": "🦢天天┃1080P",
-		"type": 3,
-		"quickSearch": 1,
-		"api": "csp_AppRJ",
-		"ext": "sHR2rlsfjI4L3t4RXQMknxhunFUlA4159TKiKvIPpfcM1xianxebcSLajBbwFymqC+z9WoGzQYbh7FSvh8KdiC0BKF0CalaPaCEMOZm+ClGEeNzXAaR0FnrV04SiB2NK"
-	},
+      "key": "天天弹幕",
+      "name": "天天┃弹幕",
+      "type": 3,
+      "api": "csp_TianTian",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "danmu": true,
+        "site": "aHR0cDovL3R0LnlzZHFqcy5jbg=="
+      }
+    },
     {
 		"key": "QD4K",
 		"name": "🐷猪猪┃单线4K",
