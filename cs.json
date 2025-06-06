@@ -178,6 +178,15 @@
         "分类": "电影$1#电视剧$2#动漫$3#综艺$4#18禁$6"
       }
     },
+	{
+      "key": "醒吧",
+      "name": "杏吧",
+      "type": 0,
+      "api": "https://sex8zy7.com/api.php/provide/vod/at/xml",
+      "searchable": 1,
+      "changeable": 1,
+      "playurl": "json:https://xbww888.com/?url="
+    },
     {
 		"key": "悠悠",
 		"name": "🏆悠悠┃1080P",
