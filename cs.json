@@ -16,6 +16,7 @@
             "name": "🥽臻彩┃4K4K",
             "type": 3,
             "api": "csp_AppYsV2",
+			"jar": "https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1749178719932/0606.jpg",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -57,14 +58,15 @@
       }
     },
 	{
-      "key": "二三",
-      "name": "🧸木偶┃1080P",
-      "type": 3,
-      "api": "csp_Muou",
-	  "jar": "./spider.jar",
-      "playerType": 2,
-      "ext": "caHR0cHM6Ly8xMjN5c3cuY29tfDIz5b2x6KeGfDQuMS44"
-    },
+			"key": "csp_nongmin",
+			"name": "👨农民┃1080P",
+			"type": 3,
+			"api": "csp_Wwys",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1,
+			"ext": "https://m.wwgz.cn/"
+		},
 	{
       "key": "浪酷弹幕",
       "name": "✈️浪酷┃1080P",
