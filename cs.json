@@ -191,7 +191,7 @@
 			"key": "hipy_js_4K",
 			"name": "🔞4K┃视频",
 		      "type": 3,
-      "api": "./js/4K.py",
+      "api": "./JS/4K.py",
 	  "jar": "./bhtv.jar",
       "searchable": 1,
       "quickSearch": 1,
