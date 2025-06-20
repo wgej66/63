@@ -1,1 +1,501 @@
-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
+{
+  "spider": "https://gitee.com/lwlxh/tvhome/raw/master/cs.jpg",
+  "sites": [
+     {
+            "key": "js豆瓣1",
+            "name": "🧿AI去广告",
+            "type": 3,
+            "api": "./lib/drpy2.min.js",
+            "ext": "./lib/douban.js",
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 0
+        },
+    {
+      "key": "huomaoys",
+      "name": "🐱火猫┃1080P",
+      "type": 3,
+      "api": "csp_Muou",
+      	"jar": "https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1749917849270/0615qj.jpg;md5;410ad21caad9e6f6d40c1ae5ca2be662",
+      "playerType": 2,
+      "ext": "7lj763gg0939790i413gi484k8058896highi4414h68l7g6hk8qiaojig9k2k289l9ik807i213k5j602"
+    },
+	{
+      "key": "天天弹幕",
+      "name": "🦢天天┃1080P",
+      "type": 3,
+      "api": "csp_TianTian",
+	  "jar": "./spider.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "danmu": true,
+        "site": "aHR0cDovL3R0LnlzZHFqcy5jbg=="
+      }
+    },
+    {
+		"key": "QD4K",
+		"name": "🐷猪猪┃单线4K",
+		"type": 3,
+		"api": "csp_AppYsV2",
+		"playerType": 2,
+		"ext": "http://172.83.156.150:1010/api.php/app/"
+	},
+	{
+      "key": "厂长弹幕",
+      "name": "🐸厂长┃1080P",
+      "type": 3,
+      "api": "csp_Czzy",
+	  "jar": "./spider.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "danmu": true
+      }
+    },
+	{
+			"key": "csp_nongmin",
+			"name": "👨农民┃1080P",
+			"type": 3,
+			"api": "csp_Wwys",
+			"jar": "https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1749178719932/0606.jpg",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1,
+			"ext": "https://m.wwgz.cn/"
+		},
+	{
+      "key": "浪酷弹幕",
+      "name": "✈️浪酷┃1080P",
+      "type": 3,
+      "api": "csp_TianTian",
+	  "jar": "./spider.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "danmu": true,
+        "site": "aHR0cDovL3YubGt1eXMuY24="
+      }
+    },
+	{
+      "key": "荐片",
+      "name": "荐片｜1080P",
+      "api": "csp_Jianpian",
+      "type": 3,
+      "playerType": 1,
+      "ext": "http://api2.rinhome.com"
+    },
+	{
+      "key": "蝴蝶",
+      "name": "💯蝴蝶┃1080P",
+      "type": 3,
+      "api": "csp_Hudie",
+	  "jar": "./spider.jar",
+      "playerType": 2,
+      "ext": "eaHR0cHM6Ly9kLmRjbW92aWUudG9w"
+    },
+	{
+      "key": "追剧弹幕",
+      "name": "👨追剧｜1080P",
+      "type": 3,
+      "api": "./JS/drpy2.min.js",
+      "ext": "./JS/追剧弹幕.js"
+    },
+	 {
+      "key": "hipy_js_TVB云播",
+      "name": "🚗TVB┃1080P",
+      "type": 3,
+      "api": "./lib/drpy2.min.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "order_num": 0,
+      "ext": "./lib/TVB云播.js"
+    },
+	{
+      "key": "永乐影视",
+      "name": "🛹永乐┃1080P",
+      "type": 3,
+      "api": "csp_XBPQ",
+	  "jar": "./spider.jar",
+      "ext": "./XBPQ/永乐影视.json"
+    },
+	{
+      "key": "云播💋蓝光",
+      "name": "☁️云播┃1080P",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "./spider.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "导演": "宝盒TV",
+        "主演": "主演：</span>&&</p>",
+        "简介": "宝盒提醒您,请勿相信影片中的广告，以免上当受骗！+class=\"sketch content\">&&</span>",
+        "数组": "myui-vodlist__thumb&&</a>",
+        "标题": "title=\"&&\"",
+        "副标题": "pic-tag pic-tag-top\">&&</span>",
+        "图片": "data-original=\"&&\"",
+        "链接": "href=\"&&\"",
+        "搜索模式": "1",
+        "搜索url": "/vod/search.html?wd={wd}&submit=",
+        "搜索数组": "myui-vodlist__thumb img-lg-150 img-md-150 img-sm-150 img-xs-100 lazyload\"&&</a>",
+        "搜索标题": "title=\"&&\"",
+        "搜索副标题": "background-color:*>&&</span>",
+        "搜索图片": "data-original=\"&&\"",
+        "搜索链接": "href=\"&&\"",
+        "线路数组": "</a><h3&&/h3>",
+        "线路标题": "专享",
+        "分类url": "http://www.tvyb03.com/vod/show/area/{area}/by/{by}/class/{class}/id/{cateId}/lang/{lang}/page/{catePg}/year/{year}.html",
+        "分类": "电影$1#电视剧$2#综艺$3#动漫$4"
+      }
+    },
+	{
+      "key": "奇优🏮秒播",
+      "name": "🎬奇优|1080P",
+     "jar": "https://gitee.com/lwlxh/tvhome/raw/master/o.jar",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "简介": "影视提醒您,请勿相信影片中的广告，以免上当受骗！+&&</div>",
+        "导演": "影视TV",
+        "主演": "主演：&&</p>",
+        "线路数组": "影视专享",
+        "线路标题": "影视专享",
+        "播放数组": "stui-content__playlist clearfix&&</ul>",
+        "播放列表": "<li>&&</li>",
+        "播放标题": ">&&</a>",
+        "分类url": "http://www.qiyoudy1.com/list/{cateId}_{catePg}.html[http://www.qiyoudy1.com/list/{cateId}.html];;ak",
+        "分类": "电影$1#电视剧$2#动漫$3#综艺$4#18禁$6"
+      }
+    },
+    {
+		"key": "悠悠",
+		"name": "🏆悠悠┃1080P",
+		"type": 3,
+		"api": "csp_AppGet",
+		"ext": "sHR2rlsfjI4L3t4RXQMkn79xB3JdCtvHn5YENUym6LyErzV6pLGVtifqGcc9Sy43MR8tVRppqG7EldVGDzg4DYFriUwhmAtX9IMMJV6enkR2BPZKdfRENYUR+2ul82lNN/JYLk4c2LicrYG8kYvBuWxKWOs6tilF1YG86e0wjH1KhRVseD1JKpM96FaPPw6I74qMxH6Ifd+L4pQ84rLzs9WKT1q8lGsTzIZ5+R7XYsbN2Jz+bJOJTAVWPbV3dDD1"
+	},
+    {
+		"key": "仓鼠",
+		"name": "🐀仓鼠┃1080P",
+		"type": 3,
+		"quickSearch": 1,
+		"api": "csp_AppGet2",
+		"ext": "sHR2rlsfjI4L3t4RXQMkn85YdqME5ZFXdHXyEUNrexXmXuKOZHlPhQJvT6ZKEMODJQuGTLg+gpKS+XoOxUH8DdjcutGqV/lfrY9l/Ww/J/LYA0AH34KTXsOeg1p5p+KSYaG5at+IT/dqPugeQjLLpkECHqWJpIs4B2evdM7dDIOBuPmMrT5lbU1yNZHMNkr8tConVxhS1qlq57WIByuNTQ=="
+	},
+    {
+		"key": "水滴",
+		"name": "💧水滴┃1080P",
+		"type": 3,
+		"quickSearch": 1,
+		"api": "csp_AppGet2",
+		"ext": "sHR2rlsfjI4L3t4RXQMkn9964m8oyAP5Q1pq67Vyh7V8ESTgG/jVLrcHt3eKCMbyNGbDyZFu9n7Zd6zMxZJXTkhGtT9DNgJA5YOi9roHwbrmlgGw3de3X42kvYAYCcSnIqa9zR24cDQyq4GwTX7H3QnCkd4xZNrHiLxgPc6nD8L96MLxkLnsYlMQbDTPCOQW"
+	},
+	{
+			"key": "追忆",
+			"name": "💭追忆┃单线4K",
+			"type": 3,
+			"api": "csp_Shark",
+			"playerType": 2,
+			"jar": "https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1749917849270/0615qj.jpg;md5;410ad21caad9e6f6d40c1ae5ca2be662",
+			"ext": "7lj763gg402i794247239g9jk10kjl82l3g6845ki2i66j7906194lg6g8460h5k548i51l8824hjj902309g182l7kl0hk3l4776346lihki7kl3kj425kl3jk31j0kggkhj0g7l5632376984k395496k449626gh0k66l26k7j6h49j9331h9701k106i"
+		},
+    {
+		"key": "光速",
+		"name": "☁️云端┃1080P",
+		"type": 3,
+		"quickSearch": 1,
+		"api": "csp_AppGet",
+		"ext": "sHR2rlsfjI4L3t4RXQMknxNA7c6hcC3VanmE12u0Xu3CTtFtxRELPpvYrBPoXSST9rM4/zqxtg1ZlYdAfbBcu8j2ixF3Zl35t0r1NRL4FKDRtJIzUE6I7MVJAA2Q7brwZK+MVlV3Ya12XCFMmiAzIuP0q31Q3cWJWeBlJ/HkevUD3YrCzVx/d7ctov8ddn/OUS1xjTCIpJ+asEfpCWB+DTxkjbl8kfze+MSaichpJzQDMK2bWUphsOPryk49lVX7Gnm5A77V9sipi2ia5fPcYACDcbL9VXi31e2BvqNcvmE="
+	},
+    {
+		"key": "人人",
+		"name": "⛄️人人┃1080P",
+		"type": 3,
+		"api": "csp_AppGet",
+		"ext": "sHR2rlsfjI4L3t4RXQMknw+zXdsvYSFPrylVBk8Otj7BtrOcImUIxu7uCmi/oCEVSH+1Tuw/tXHzW47SGQsj8bRydPRgWesjHAxv9eu8eO9hOGeUeBKsucMHODs09HXY4kiPp3p1vemBghpvJFm9mx/FFTQYaEQ33Bpqwk73VkDa2zWgoB0CNuBseJhbj2hRKqOiT08iymzh4sSfhjJ5tbS5yTDxPIJAjwMijWuyOJB++d859vxajKD2Jg5qw0lv"
+	},
+    {
+		"key": "电影",
+		"name": "🎬电影┃1080P",
+		"type": 3,
+		"quickSearch": 1,
+		"api": "csp_AppGet",
+		"ext": "sHR2rlsfjI4L3t4RXQMknwVOqdD9gPzfYgo/IDVldfFlUVRxMhFa2sMsM3jbFDHf0JeBOxGU/o2kx5CXvQT/L2bX6V7O1a4e1OUxpnYI11YpBWQjTFE4gjUC579JwV+7XsWgMJ35bTzURfWg+DYOBr8Qaiyjp0ceuD6TwFyfcNku38N3wEf629K9W7TYaAEe"
+	},
+    {
+		"key": "csp_SAOHUO",
+		"name": "🔥火火┃1080P",
+		"type": 3,
+		"quickSearch": 1,
+		"api": "csp_SaoHuo"
+	},
+	{
+		"key": "csp_baibai",
+		"name": "🦵白白┃1080P",
+		"type": 3,
+		"quickSearch": 1,
+		"api": "csp_SuBaiBai",
+		"ext": "https://www.subaibai.com"
+	},
+	{
+		"key": "csp_LiteApple",
+		"name": "🍎苹果┃1080P",
+		"type": 3,
+		"quickSearch": 1,
+		"api": "csp_LiteApple"
+	},
+	{
+		"key": "csp_Gz360",
+		"name": "🍉瓜子┃1080P",
+		"type": 3,
+		"quickSearch": 1,
+		"api": "csp_Gz360"
+	},
+	{
+		"key": "步步",
+		"name": "👟步步┃1080P",
+		"type": 3,
+		"api": "https://weixine.net/js/lib/drpy2.min.js",
+		"ext": "https://gitee.com/smallmi1007/mimi/raw/master/ceshi.js"
+	},
+	{
+		"key": "csp_Jpys",
+		"name": "🥇金牌┃1080P",
+		"type": 3,
+		"quickSearch": 1,
+		"api": "csp_Jpys"
+	},
+    {
+		"key": "彼岸",
+		"name": "🏖比岸┃1080P",
+		"type": 3,
+		"api": "csp_AppGet",
+		"ext": "sHR2rlsfjI4L3t4RXQMkn7aCdbmEEJemIAMIZKUtqGgsGGu8pwXvr2LeRsZcUw470sPHEcVGwL+S1KXewVMXjiKIO8pyAb+D92wSofXabJ9D/vp1BrWcRY0oqseMr0zdjuUttXvKLF3XIAMohb0gy17AJwWfADv8Wx1ra5IL24b2nxG2mlHFKyBU+JPeaCC+MC0C5XKErmQDfukUrod2vFfOf3hBQOgF1s4YCnVypCrZ/kuEv9GBLPI+6ikvXEkQ8L//Ka1SL++vi3Do4Ub+DA=="
+	},
+	{
+      "key": "橘子",
+      "name": "🐓橘子｜1080P",
+      "type": 3,
+      "quickSearch": 1,
+      "api": "csp_AppGet",
+	  "jar": "https://gitee.com/baohe2025/bh/raw/master/spider.jar",
+      "ext": {
+        "url": "https://api1.bffree.cn",
+        "dataKey": "2015692015692015",
+        "dataIv": "2015692015692015",
+        "deviceId": "",
+        "version": "300"
+      }
+    },
+	{
+      "key": "米兔",
+      "name": "🐂米兔｜1080P",
+      "type": 3,
+      "quickSearch": 1,
+      "api": "csp_AppGet",
+	  "jar": "https://gitee.com/baohe2025/bh/raw/master/spider.jar",
+      "ext": {
+        "url": "http://v.tkbot.fun",
+        "dataKey": "d032c12876bc6848",
+        "dataIv": "d032c12876bc6848",
+        "deviceId": "",
+        "version": "200"
+      }
+    },
+	{
+      "key": "在看",
+      "name": "👟在看｜1080P",
+      "type": 3,
+      "quickSearch": 1,
+      "api": "csp_AppGet",
+	  "jar": "https://gitee.com/baohe2025/bh/raw/master/spider.jar",
+      "ext": {
+        "url": "http://149.88.64.161:9525",
+        "dataKey": "123456789ABCDEFG",
+        "dataIv": "123456789ABCDEFG",
+        "deviceId": "",
+        "version": ""
+      }
+    },
+	 {
+      "key": "星河",
+      "name": "🐀星河｜1080P",
+      "type": 3,
+      "quickSearch": 1,
+      "api": "csp_AppGet",
+	  "jar": "https://gitee.com/baohe2025/bh/raw/master/spider.jar",
+      "ext": {
+        "url": "http://121.62.22.204:9876",
+        "dataKey": "f5e2tx53ykp6s2c9",
+        "dataIv": "f5e2tx53ykp6s2c9",
+        "deviceId": "",
+        "version": "361"
+      }
+    },
+    {
+      "key": "若惜",
+      "name": "🏖若惜｜1080P",
+      "type": 3,
+      "quickSearch": 1,
+      "api": "csp_AppGet",
+	  "jar": "https://gitee.com/baohe2025/bh/raw/master/spider.jar",
+      "ext": {
+        "url": "http://110.40.59.188:9527",
+        "dataKey": "ebad3f1a58b13933",
+        "dataIv": "ebad3f1a58b13933",
+        "deviceId": "",
+        "version": ""
+      }
+    },
+    {
+		"key": "push_agent",
+		"name": "🛴推送┃播放",
+		"type": 3,
+		"api": "csp_Push",
+		"searchable": 0,
+		"ext": ""
+	}],
+	"parses": [{
+		"name": "Json聚合",
+		"type": 3,
+		"url": "Demo"
+	},
+	{
+		"name": "影视聚合",
+		"type": 3,
+		"url": "影视"
+	},
+	{
+		"name": "牛牛2",
+		"type": 1,
+		"url": "https://zy.qiaoji8.com/xiafan.php?url=",
+		"ext": {
+			"flag": ["QD4K", "iyf", "duanju", "gzcj", "GTV", "GZYS", "weggz", "Ace"],
+			"header": {
+				"User-Agent": "okhttp/4.9.1"
+			}
+		}
+	},
+	{
+		"name": "8090g",
+		"type": 0,
+		"url": ""
+	},
+	{
+		"name": "虾米",
+		"type": 0,
+		"url": ""
+	},
+	{
+		"name": "夜幕",
+		"type": 0,
+		"url": ""
+	}],
+	"logo": "https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1739415605613/015dae5bcd1ff5a801213dea55f8c4.jpg",
+	"lives": [{
+		"name": "央卫",
+		"type": 0,
+		"url": "https://livetv.wqwqwq.sbs/tv.m3u",
+		"playerType": 1,
+		"logo": "https://live.fanmingming.com/tv/{name}.png"
+	},
+	{
+		"name": "V4聚合（卡顿请按左┃右键换线）",
+		"type": 0,
+		"url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/wwb521/live/main/tv.m3u",
+		"playerType": 1
+	},
+	{
+		"name": "IPV6",
+		"type": 0,
+		"url": "https://live.fanmingming.com/tv/m3u/ipv6.m3u",
+		"playerType": 1,
+		"logo": "https://live.fanmingming.com/tv/{name}.png"
+	},
+	{
+		"name": "平台直播",
+		"type": 0,
+		"url": "https://tv.iill.top/m3u/Live",
+		"ua": "okhttp/3.15",
+		"playerType": 2
+	}],
+	"rules": [{
+		"name": "♻️量非",
+		"hosts": ["lz", "vip.lz", "v.cdnlz", "hd.lz", "ffzy", "vip.ffzy", "hd.ffzy"],
+		"regex": ["#EXT-X-DISCONTINUITY\r*\n*#EXTINF:6.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY", "#EXT-X-DISCONTINUITY\r*\n*#EXTINF:6.600000,[\\s\\S]*?#EXT-X-DISCONTINUITY"]
+	},
+	{
+		"name": "♻️索尼",
+		"hosts": ["suonizy", "qrssv.com"],
+		"regex": ["15.1666", "15.2666"]
+	},
+	{
+		"name": "♻️乐视",
+		"hosts": ["leshiyun"],
+		"regex": ["15.92"]
+	},
+	{
+		"name": "♻️优质",
+		"hosts": ["yzzy", "playback"],
+		"regex": ["16.63", "18.66", "17.66", "19.13"]
+	},
+	{
+		"name": "♻️快看",
+		"hosts": ["kuaikan", "vip.kuaikan"],
+		"regex": ["15.32", "15.231", "18.066"]
+	},
+	{
+		"name": "♻️360",
+		"hosts": ["lyhuicheng"],
+		"regex": ["#EXTINF.*?\\s+.*?hrz8QcR9.*?\\.ts\\s+", "#EXT-X-KEY:METHOD=NONE[\\s\\S]*?#EXT-X-DISCONTINUITY"]
+	},
+	{
+		"name": "♻️开源棋牌",
+		"hosts": ["askzycdn", "jkunbf", "bfikuncdn", "bfaskcdn"],
+		"regex": ["#EXT-X-KEY:METHOD=NONE\r*\n*#EXTINF:5,[\\s\\S]*?#EXT-X-DISCONTINUITY", "#EXT-X-KEY:METHOD=AES-128,URI=\"[^\"]+\"\r*\n*#EXTINF:3.333,[\\s\\S]*?#EXT-X-DISCONTINUITY"]
+	},
+	{
+		"name": "♻️暴风",
+		"hosts": ["bfengbf.com", "bfzy", "c1"],
+		"regex": ["#EXTINF.*?\\s+.*?adjump.*?\\.ts\\s+", "#EXT-X-DISCONTINUITY\r*\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY"]
+	},
+	{
+		"name": "♻️农民",
+		"hosts": ["toutiaovod.com"],
+		"regex": ["video/tos/cn"]
+	},
+	{
+		"name": "♻️火山",
+		"hosts": ["huoshan.com"],
+		"regex": ["item_id="]
+	},
+	{
+		"name": "♻️抖音",
+		"hosts": ["douyin.com"],
+		"regex": ["is_play_url="]
+	},
+	{
+		"name": "♻️磁力",
+		"hosts": ["magnet"],
+		"regex": ["最 新", "直 播", "更 新"]
+	},
+	{
+		"name": "♻️饭团点击",
+		"hosts": ["dadagui", "freeok", "dadagui"],
+		"script": ["document.querySelector(\"#playleft iframe\").contentWindow.document.querySelector(\"#start\").click();"]
+	},
+	{
+		"name": "♻️毛驴点击",
+		"hosts": ["www.maolvys.com"],
+		"script": ["document.getElementsByClassName('swal-button swal-button--confirm')[0].click()"]
+	}]
+}
