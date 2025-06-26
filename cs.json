@@ -36,7 +36,7 @@
     },
 	{
       "key": "py_jieyingshi",
-      "name": "界影视┃蓝光",
+      "name": "界影视┃1080",
       "type": 3,
       "api": "./PY/jieyingshi.py",
 	  "jar": "./spider.jar",
@@ -45,6 +45,42 @@
       "filterable": 0,
       "changeable": 0
     },
+	{
+      "key": "猎手影视",
+      "name": "猎手┃1080",
+      "type": 3,
+      "api": "./PY/猎手影视.py",
+	  "jar": "./spider.jar",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    }, 
+	{
+            "key": "qj影视",
+            "name": "奇迹┃1080",
+            "type": 3,
+            "api": "./PY/奇迹APP.py",
+			"jar": "./spider.jar",
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "playerType": 2
+        },
+		{
+            "key": "国外句影视",
+            "name": "外剧┃1080",
+            "type": 3,
+            "api": "./PY/国外剧APP.py",
+			"jar": "./spider.jar",
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "playerType": 2
+        }, 
     {
 		"key": "QD4K",
 		"name": "🐷猪猪┃单线4K",
