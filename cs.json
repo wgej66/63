@@ -34,6 +34,17 @@
         "site": "aHR0cDovL3R0LnlzZHFqcy5jbg=="
       }
     },
+	{
+      "key": "py_jieyingshi",
+      "name": "界影视┃蓝光",
+      "type": 3,
+      "api": "./PY/jieyingshi.py",
+	  "jar": "./spider.jar",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
+    },
     {
 		"key": "QD4K",
 		"name": "🐷猪猪┃单线4K",
