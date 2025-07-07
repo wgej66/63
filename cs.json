@@ -371,7 +371,7 @@
       "api": "csp_AppGet",
 	  "jar": "https://gitee.com/baohe2025/bh/raw/master/spider.jar",
       "ext": {
-        "url": "http://v.tkbot.fun",
+        "url": "https://new.tkbot.fun",
         "dataKey": "d032c12876bc6848",
         "dataIv": "d032c12876bc6848",
         "deviceId": "",
