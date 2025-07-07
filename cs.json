@@ -39,7 +39,7 @@
         "播放列表": "<a&&/a>[包含:magnet]",
         "播放标题": ">&&<",
         "播放链接": "href=\"&&\"",
-        "分类url": "https://www.foxjun.com/channel/{cateId}.html?apage={catepg}",
+        "分类url": "https://www.foxjun.com/channel/{cateId}.html?page={catepg}",
         "分类": "国产剧$guochanju#电影$dianying#动画$donghua#美欧剧$meiouju#日韩剧$rihanju"
       }
     },
