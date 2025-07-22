@@ -369,9 +369,10 @@
 	{
 		"key": "csp_Jpys",
 		"name": "🥇金牌┃1080P",
-		"type": 3,
-		"quickSearch": 1,
-		"api": "csp_Jpys"
+		  "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "api": "csp_Jpys"
 	},
     {
 		"key": "彼岸",
